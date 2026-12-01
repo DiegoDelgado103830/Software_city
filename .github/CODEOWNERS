@@ -10,5 +10,5 @@
 *                    @DiegoDelgado103830
 
 # Specifieke hoedersrollen (iedereen blijft over de hele repo meebouwen en reviewen):
-/database/           @student-backend @DiegoDelgado103830
-/public/assets/css/  @student-ux @DiegoDelgado103830
+/database/            @DiegoDelgado103830
+/public/assets/css/   @DiegoDelgado103830
